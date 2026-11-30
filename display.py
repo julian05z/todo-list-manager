@@ -9,12 +9,15 @@ def view_tasks(task_list):
         print("There aren't any tasks yet.")
         return
     else:
-        for task_number, task in enumerate(task_list, start=1): # enumerate goes through the list and gives the task with its position - instead of a manual counter variable
-            if task["is_complete"]: # convert bool into string
-                status = "Finished"
-            else:
-                status = "Open"
-            print(f"{task_number}. {task['description']} | Deadline: {task['deadline']} | Category: {task['category']} | Notes: {task['notes']} | Status: {status}") # print all existing tasks in agreed upon format
+        priorities = ['High', 'Medium', 'Low']
+        for priority in priorities:
+            for task_number, task in enumerate(task_list, start=1): # enumerate goes through the list and gives the task with its position - instead of a manual counter variable
+                if task['priority'] == priority:
+                    if task["is_complete"]: # convert bool into string
+                        status = "Finished"
+                    else:
+                        status = "Open"
+                    print(f"{task_number}. {task['description']} | Priority: {task['priority']} | Deadline: {task['deadline']} | Category: {task['category']} | Notes: {task['notes']} | Status: {status}") # print all existing tasks in agreed upon format
 
 
 # Define functions for filtering by completion status
