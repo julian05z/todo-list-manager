@@ -45,6 +45,7 @@ def edit_task(task_list):
     print("3. Priority")
     print("4. Category")
     print("5. Notes")
+    print("0. Cancel")
     
     while True:
         field_choice = input("Which field do you want to edit?: ")
@@ -64,6 +65,9 @@ def edit_task(task_list):
         elif field_choice == "5":
             field = "notes"
             break
+        elif field_choice == "0":
+            print("Cancelled.")
+            return
         else:
             print("Please choose a valid field.")
 
