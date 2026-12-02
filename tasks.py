@@ -48,7 +48,7 @@ def edit_task(task_list):
     print("0. Cancel")
     
     while True:
-        field_choice = input("Which field do you want to edit?: ")
+        field_choice = input("Which field do you want to edit?: ").strip()
     
         if field_choice == "1":
             field = "description"
@@ -81,10 +81,15 @@ def edit_task(task_list):
     elif field == "category":
         new_value = ask_category()
     else:
-        new_value = input("Enter the new note: ")
+        new_value = input("Enter the new note: ").strip()
 
+    old_value = task_list[index][field]
     task_list[index][field] = new_value
-    print(f"{field} was changed to {new_value}.")
+    if new_value == "":
+        print("Note removed.")
+    else:
+        print(f"{field} was changed from {old_value} to {new_value}.")
+    view_tasks(task_list)
 
 
 # Define function for setting task status to complete
