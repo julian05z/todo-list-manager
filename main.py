@@ -51,7 +51,7 @@ while True:
        
         category = ask_category()
        
-        notes = input("Add any extra notes to this task (optional): ")
+        notes = input("Add any extra notes to this task (optional): ").strip()
         
         add_task(tasks, description, deadline, priority, category, notes)
         
