@@ -386,3 +386,12 @@ These libraries are part of the Python standard library, so no external installa
 | Milos Dumitrovic | User Stories 4, 7, 8: Edit a task, Category / Subject Assignment, Notes |
 | Fabio Rubin | User Stories 5, 6, 9: Data Validation, Priority, Filter |
 | Julian Zurkinden | User Stories 10, 11, 12: Search by Keyword, Overdue and Upcoming Deadlines, Progress Overview |
+
+
+## 📄 License
+
+© 2026 Mateja Dimitrijevic, Milos Dumitrovic, Fabio Rubin, Julian Zurkinden. All rights reserved.
+
+This project was created as part of the module *Programming Foundations* (BSc Business Information Technology, FHNW, Autumn Semester 2026).
+
+The code and documentation in this repository may be viewed for educational and assessment purposes. Copying, modifying, distributing or using this project, in whole or in part, is not permitted without the written permission of the authors.
